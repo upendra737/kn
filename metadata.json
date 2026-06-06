@@ -1,0 +1,6 @@
+{
+  "name": "KN Vegetable Farm Web Portal",
+  "description": "Premium-agricultural, fresh organic farm-to-table vegetable catalog and vendor validation portal for Tarkeshwor, Kathmandu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

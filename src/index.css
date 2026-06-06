@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* PRD Custom Color Tokens */
+  --color-forest: #1E3F20;
+  --color-leaf: #4A7C59;
+  --color-carrot: #E9C46A;
+  --color-carrot-dark: #D97706;
+  --color-cream: #FAF9F6;
+  --color-charcoal: #1C1C1C;
+  --color-earth: #606253;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Geometric Balance Custom Utilities */
+.glass {
+  background: rgba(250, 249, 246, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(30, 63, 32, 0.08);
+}
+
+.geom-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(30, 63, 32, 0.08);
+  border-radius: 8px;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.geom-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(30, 63, 32, 0.05);
+  border-color: rgba(30, 63, 32, 0.15);
+}
+
+.badge-gold {
+  background: var(--color-carrot);
+  color: var(--color-forest);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.geom-btn-primary {
+  background: var(--color-forest);
+  color: #FAF9F6;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 11px;
+  padding: 12px 24px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.geom-btn-primary:hover {
+  background: var(--color-leaf);
+  transform: translateY(-1px);
+}
+
+.geom-btn-outline {
+  border: 1.5px solid var(--color-forest);
+  color: var(--color-forest);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 11px;
+  padding: 12px 24px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.geom-btn-outline:hover {
+  background: rgba(30, 63, 32, 0.04);
+  transform: translateY(-1px);
+}
+
